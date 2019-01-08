@@ -1,0 +1,1 @@
+This add-on SFRA cartridge allows merchandisers to add ribbon text or image on the product listing page via a promotion
