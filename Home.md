@@ -18,6 +18,6 @@ For a promotion, the **Image** field is used for the ribbon image. Width has bee
 Modify ribbon.css to apply any desired ribbon style changes
 
 #### Promotion Details
-For a promotion, the **Promotion Detail** field is used as the promotion text for the following pages:
+For a promotion, the **Promotion Details** field is used as the promotion text for the following pages:
 * Product detail 
 * Checkout
